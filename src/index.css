@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  --font-brand: "Google Sans Code", monospace;
+}
+
+.font-brand {
+  font-family: var(--font-brand);
+}
